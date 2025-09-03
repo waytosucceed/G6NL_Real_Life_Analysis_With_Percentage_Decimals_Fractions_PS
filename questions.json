@@ -1,0 +1,152 @@
+{
+  "heading": "Real Life Analysis With Percentage, Decimals And Fractions",
+  "topics": [
+    {
+      "heading": "Real Life Analysis With Percentage, Decimals And Fractions",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["Liam has a budget of $60. He wants to buy a backpack that costs $58 before tax. The shop adds 5% tax. Can Liam afford the backpack?"],
+    "options": [
+      { "text": "Yes, he still has $2 left" },
+      { "text": "Yes, but he will have only $0.10 left" },
+      { "text": "No, he will need $2.90 more" },
+      { "text": "No, he will need $0.90 more" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 2,
+    "question": ["A coat costs $140. <br>Shop A gives a 25% discount. <br>Shop B gives a 20% discount and then adds 5% sales tax.<br> Which shop is cheaper?"],
+    "options": [
+      { "text": "Shop A" },
+      { "text": "Shop B" },
+      { "text": "Both same" },
+      { "text": "Cannot be compared" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": ["A cake recipe needs 3.0 kg flour and 1.5 kg sugar. <br>Jake has ¾ of 2.5 kg flour and 70% of 1.2 kg sugar in his kitchen.<br> Can he make the cake?"],
+    "options": [
+      { "text": "Yes, he has enough of both" },
+      { "text": "No, he is short of flour" },
+      { "text": "No, he is short of sugar" },
+      { "text": "No, he is short of both" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 4,
+    "question": ["Sophia buys 2 kg mangoes at $3.00 per kg and 3 kg oranges at $2.00 per kg. She also pays 5% extra as service charge.<br> How much does she pay in total?"],
+    "options": [
+      { "text": "$12.00" },
+      { "text": "$12.60" },
+      { "text": "$13.20" },
+      { "text": "$15.75" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": ["Olivia has a budget of $30. She buys 1 burger for $14.50 and 2 juices for $3.75 each. The restaurant adds 10% tax. Does Olivia have enough money?"],
+    "options": [
+      { "text": "Yes, she still has $7.00 left" },
+      { "text": "Yes, she still has $5.80 left" },
+      { "text": "No, she is short of $1.80" },
+      { "text": "No, she is short of $5.80" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": ["A box contains 84 candies. ⅓ are caramel, 0.25 are lemon, the rest are mint. How many mint candies are there?"],
+    "options": [
+      { "text": "30" },
+      { "text": "32" },
+      { "text": "35" },
+      { "text": "36" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": ["A pair of jeans costs $100. The shop gives a 10% discount and then charges 8% sales tax on the discounted price. What is the final cost?"],
+    "options": [
+      { "text": "$97.20" },
+      { "text": "$96.00" },
+      { "text": "$98.50" },
+      { "text": "$99.00" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": ["A chocolate cake recipe needs 50% flour, 25% sugar, 15% butter, and 10% eggs. If the cake weighs 2.0 kg, how much sugar is required?"],
+    "options": [
+      { "text": "0.25 kg" },
+      { "text": "0.40 kg" },
+      { "text": "0.50 kg" },
+      { "text": "0.60 kg" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": ["A juice mix has 35% grape juice, 0.30 pineapple juice, and the rest apple juice. If the total mix is 5.0 liters, how much apple juice is needed?"],
+    "options": [
+      { "text": "1.75 L" },
+      { "text": "2.00 L" },
+      { "text": "2.15 L" },
+      { "text": "2.25 L" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": ["A salad requires 3.0 kg of vegetables. The recipe says: 0.5 of it must be carrots, 30% must be cucumbers, the rest lettuce. How many kg of lettuce are needed?"],
+    "options": [
+      { "text": "0.30 kg" },
+      { "text": "0.60 kg" },
+      { "text": "0.90 kg" },
+      { "text": "1.00 kg" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": ["A bag of wheat costs $80. The shop gives a 25% discount, but then adds 10% tax on the discounted price.<br> Final price = $______ ______ . ______ ______"],
+    "input": ["","","",""],
+    "answer": ["6","6","0","0"]
+  },
+  {
+    "questionNo": 12,
+    "question": ["A bakery sells pies. One pie weighs 1800 g. <br>Recipe: ½ flour, 0.25 sugar, rest butter.<br> Amount of sugar needed = ______ g"],
+    "input": [""],
+    "answer": ["450"]
+  },
+  {
+    "questionNo": 13,
+    "question": ["Noah has $300. He buys a tablet marked $240 with a 20% discount. He also buys a backpack costing ⅗ of $60. Finally, he pays an extra 5% tax on the total bill.<br> Total money spent = $______ ______ ______ . ______ ______<br> Money left = $______ ______ . ______ ______"],
+    "input": ["","","","","","","","",""],
+    "answer": ["2","3","9","4","0","6","0","6","0"]
+  },
+  {
+    "questionNo": 14,
+    "question": ["A bakery makes 100 donuts. ¼ are chocolate, 0.35 are vanilla. The rest are strawberries. Out of the strawberry donuts, 25% are packed in gift boxes.<br> Number of strawberry donuts in gift boxes = ______"],
+    "input": [""],
+    "answer": ["10"]
+  },
+  {
+    "questionNo": 15,
+    "question": ["Ava buys a coat for $200. The shop first increases the price by 15%, then adds an extra 10% tax.<br> Ava pays = $______"],
+    "input": [""],
+    "answer": ["253"]
+  }
+]
+
+
+    }
+  ]
+}
